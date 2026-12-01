@@ -58,6 +58,4 @@ npm run build
 
 ---
 
-## Replacing Media & Customizing Content
-All photographs, captions, and categories are centrally managed in `src/data/images.ts`. To replace photographs with original on-ground safari assets, update the URLs or add local image files inside `src/assets/`.
-Package details and business coordinates are centrally maintained in `src/data/safariData.ts`.
+
